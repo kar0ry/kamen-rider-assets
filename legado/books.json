@@ -1,0 +1,468 @@
+[
+  {
+    "bookSourceComment": "[男频] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《[网游]诡秘之主：刺客歧途》) 详情✓ OK 共100章 首章[第1章：诡梦] 末章[第96章：冲动之举与报道] OK 《第51章：反思与得失》 617个汉字 OK 最新章《第96章：冲动之举与报道》 638个汉字",
+    "bookSourceGroup": "男频",
+    "bookSourceName": "笔趣阁·8B",
+    "bookSourceType": 0,
+    "bookSourceUrl": "http://8biquge.com",
+    "customOrder": 12,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreUrl": "[{\n\t\"title\":\"排行榜💐\",\n\t\"url\":\"\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":1,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"周榜❤️\",\n\t\"url\":\"/top/week_0_{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.25,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"月榜❤️\",\n\t\"url\":\"/top/month_0_{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.25,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"总榜❤️\",\n\t\"url\":\"/top/all_0_{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.25,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"玄幻\",\n\t\"url\":\"/list1/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"武侠\",\n\t\"url\":\"/list2/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"都市\",\n\t\"url\":\"/list3/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"历史\",\n\t\"url\":\"/list4/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"网游\",\n\t\"url\":\"/list5/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"科幻\",\n\t\"url\":\"/list6/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"言情\",\n\t\"url\":\"/list7/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"其他\",\n\t\"url\":\"/list8/{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":0.2,\n\t\"layout_flexGrow\":1\n\t}\n},{\n\t\"title\":\"完本\",\n\t\"url\":\"/full/0_{{page}}.html\",\n\t\"style\":{\n\t\"layout_flexBasisPercent\":1,\n\t\"layout_flexGrow\":1\n\t}\n},]",
+    "lastUpdateTime": 1746066617610,
+    "loginUrl": "",
+    "respondTime": 8677,
+    "ruleBookInfo": {
+      "author": "ul[class=\"\"]@li.0@a@text",
+      "coverUrl": "div[class=\"col-3 col-md-2 \"]@img@src##/images##http://8biquge.com/images",
+      "intro": "[id=\"intro_pc\"]@text##您要是觉得.*",
+      "kind": "div[class=\"title\"]@a.1@text",
+      "lastChapter": "ul[class=\"row\"]@li.0@a@text",
+      "name": "h1@text",
+      "tocUrl": ""
+    },
+    "ruleContent": {
+      "content": "class.font_max@html##第\\([0-9]+\\/[0-9]+\\)页",
+      "nextContentUrl": "text.下一章@href"
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "dd.1@span@text",
+      "bookList": "[class=\"col-12 col-md-6\"]",
+      "bookUrl": "dt@a@href",
+      "checkKeyWord": "寒武再临",
+      "coverUrl": "dt@tag.img@src",
+      "intro": "dd[2,3]@text",
+      "kind": "dd.0@tag.a@text##\\[(.+)\\].+##$1",
+      "lastChapter": "dd.4@a@text##.+(第)##$1",
+      "name": "dd.0@tag.a@text##\\[.+\\]"
+    },
+    "ruleToc": {
+      "chapterList": "div[class=\"book_list book_list2\"]@ul@tag.li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href",
+      "nextTocUrl": "<js>\nlet list = [];\nlet p = java.getString(\".page-link@text\").match(/\\d\\/(\\d+)/);\n//java.log(p[1]);\nfor(let i = 1; i <= (p && p[1]? p[1] : 0); i++){  \n  let uri = baseUrl;\n  let href = uri + `index_${i}.html`;\n  //java.log(href);\n  list.push(href);\n}\nlist\n</js>"
+    },
+    "searchUrl": "/search.php?q={{key}}&p={{page}}",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "[男频] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《诡秘之主：星之彩》) 详情✓ OK 共1章 首章[第1章 朱利安·阿尔布雷希特] 末章[第1章 朱利安·阿尔布雷希特] OK 《第1章 朱利安·阿尔布雷希特》 1229个汉字 OK 最新章《第1章 朱利安·阿尔布雷希特》 1229个汉字",
+    "bookSourceGroup": "男频",
+    "bookSourceName": "笔趣阁·2345",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.biquge2345.com",
+    "customOrder": 86,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "@js:\nvar result = [];\njava.toast(\"🔥正在刷新列表,请稍等！\");\nvar push = (title, url, size) => result.push({\n    \"title\": title,\n    \"url\": url,\n    \"style\": {\n        \"layout_flexGrow\": 1,\n        \"layout_flexBasisPercent\": size\n    }\n});\nvar baseUrl = \"https://m.biquge2345.com/sort/1_1/\";\nvar tag = java.ajax(baseUrl);\nif (tag) {\n    var a = org.jsoup.Jsoup.parse(tag).select(\".fenlei a\");\n    push(\"🔥分类小说🔥\", null, 1);\n    for (var i in a) {\n        var title = a[i].text();\n        var url = a[i].attr(\"href\");\n        var size = 0.33;\n        title = String(title).replace(/\\s/g, \"\");\n        url = String(url)+ \"?page={{page}}\";      \n        push(title, url, size);\n  }\n\n} else {\n  java.toast(\"🤔列表刷新失败！！！\");     \n} \nJSON.stringify(result);",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build/TP1A.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.58 Quark/6.13.6.581 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7\"}",
+    "lastUpdateTime": 0,
+    "respondTime": 24206,
+    "ruleBookInfo": {
+      "author": "[property=\"og:novel:author\"]@content",
+      "coverUrl": "[property=\"og:image\"]@content",
+      "intro": "[property=\"og:description\"]@content",
+      "kind": "[property~=category|status|update_time]@content",
+      "lastChapter": "[property~=las?test_chapter_name]@content",
+      "name": "[property=\"og:novel:book_name\"]@content",
+      "tocUrl": "text.目录@href"
+    },
+    "ruleContent": {
+      "content": "div.5@html##.*biquge2345.*"
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "a.1@text",
+      "bookList": ".sort@.sort_two",
+      "bookUrl": "a@href",
+      "name": "a.0@text"
+    },
+    "ruleToc": {
+      "chapterList": ".sort.1@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "nextTocUrl": "text.尾页@href\n@js:\nif(result[0]&&(res = result[0].match(/(.*_)(\\d+)/))){\n  data = [];\n  for(i = 2; i <= res[2]; i++){\n    data.push(res[1] + i + '/');\n  }\n  data;\n}\n"
+    },
+    "searchUrl": "/waps.php,{\n  \"body\": \"s={{key}}&submit=\",\n  \"method\": \"POST\"\n}",
+    "weight": 0
+  },
+  {
+    "bookSourceGroup": "男频",
+    "bookSourceName": "顶点小说·23US",
+    "bookSourceType": 0,
+    "bookSourceUrl": "http://www.23uswx.la",
+    "bookUrlPattern": "http://www.23uswx.la/\\d+_\\d+/",
+    "customButton": false,
+    "customOrder": 1558,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "eventListener": false,
+    "exploreScreen": "",
+    "exploreUrl": "[{\"title\":\"玄幻小说\",\"url\":\"/xuanhuanxiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"修真小说\",\"url\":\"/xiuzhenxiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"/dushixiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"穿越小说\",\"url\":\"/chuanyuexiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"网游小说\",\"url\":\"/wangyouxiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"科幻小说\",\"url\":\"/kehuanxiaoshuo/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"完本小说\",\"url\":\"/wanben/?page={{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "lastUpdateTime": 1789964083566,
+    "respondTime": 8717,
+    "ruleBookInfo": {
+      "author": "id.info@tag.p.0@text##作    者：",
+      "coverUrl": "id.fmimg@tag.img@src",
+      "intro": "id.intro@text",
+      "kind": "[property=og:novel:update_time]@content&&\n[property=og:novel:category]@content&&\n[property=og:novel:status]@content",
+      "lastChapter": "id.info@tag.p.3@a@text",
+      "name": "id.info@tag.h1.0@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节|笔趣阁|小说"
+    },
+    "ruleContent": {
+      "content": "id.content@html##最新网址.*us|顶点小说.*us|最快更新.*最新章节！",
+      "replaceRegex": "##\\wx.la"
+    },
+    "ruleExplore": {
+      "author": ".s5@text",
+      "bookList": "ul li",
+      "bookUrl": ".s2@a@href",
+      "lastChapter": "tag.a.1@text",
+      "name": ".s2@text##《|》"
+    },
+    "ruleSearch": {
+      "author": "tag.td.2@text",
+      "bookList": "class.grid@tag.tr!0",
+      "bookUrl": "tag.td.0@tag.a@href",
+      "coverUrl": "tag.td.0@tag.a@href<js>\nvar id = result.match(/(\\d+)\\/?$/)[1];\nvar iid = parseInt(id/1000);\n'https://www.x23us.us/files/article/image/'+iid+'/'+id+'/'+id+'s.jpg';\n</js>",
+      "lastChapter": "tag.td.1@tag.a@text",
+      "name": "tag.td.0@tag.a@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节|笔趣阁|小说"
+    },
+    "ruleToc": {
+      "chapterList": "id.list@tag.dd",
+      "chapterName": "tag.a@text",
+      "chapterUrl": "tag.a@href"
+    },
+    "searchUrl": "/modules/article/search.php?q={{key}}",
+    "weight": 1,
+    "bookSourceComment": "[男频] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《诡秘之主》) 详情✓ OK 共1450章 首章[第一章 绯红] 末章[12月1日《诡秘之主》新番外发布] OK 《第二百二十六章 价值9000镑的左轮》 2689个汉字 OK 最新章《12月1日《诡秘之主》新番外发布》 173个汉字"
+  },
+  {
+    "bookSourceComment": "[综合] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中2条 样例=《《诡秘之主》》) 详情✓ OK 共1章 首章[☆、一个普通人的日常（八）] 末章[☆、一个普通人的日常（八）] OK 《☆、一个普通人的日常（八）》 1889个汉字 OK 最新章《☆、一个普通人的日常（八）》 1889个汉字",
+    "bookSourceGroup": "综合",
+    "bookSourceName": "独步小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.dbxsn.com",
+    "customButton": false,
+    "customOrder": 1192,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "eventListener": false,
+    "exploreScreen": "",
+    "exploreUrl": "[{\"title\":\"玄幻.奇幻\",\"url\":\"nav/xh-qh-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"科幻.游戏\",\"url\":\"nav/kh-yx-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"仙侠.武侠\",\"url\":\"nav/xx-wx-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"女生.言情\",\"url\":\"nav/ns-yq-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"都市.娱乐\",\"url\":\"nav/ds-yl-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"历史.军事\",\"url\":\"nav/ls-js-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"悬疑.灵异\",\"url\":\"nav/xy-ly-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"耽美.纯爱\",\"url\":\"nav/dm-ca-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.3,\"layout_flexGrow\":1}},{\"title\":\"轻小说\",\"url\":\"nav/qxs-{{page}}.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "header": "{\n\t'User-Agent': \"Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Mobile Safari/537.36 EdgA/127.0.0.0\"\n}",
+    "lastUpdateTime": 1791140121929,
+    "respondTime": 8498,
+    "ruleBookInfo": {
+      "author": "@get:{a}",
+      "coverUrl": "@get:{i}",
+      "init": "@put:{n:\"[property$=og:title]@content\",\na:\"[property$=author]@content\",\nc:\"[property~=category|status|update_time]@content\",\nl:\"[property$=latest_chapter_name]@content||[property$=lastest_chapter_name]@content\",\nd:\"class.book-detail@text\",\ni:\"[property$=image]@content\"}",
+      "intro": "@get:{d}",
+      "kind": "@get:{c}",
+      "lastChapter": "@get:{l}",
+      "name": "@get:{n}"
+    },
+    "ruleContent": {
+      "content": "#cont-body@p@text",
+      "nextContentUrl": "class.col-md-6 text-center@a.-1@href"
+    },
+    "ruleExplore": {
+      "bookList": "class.col-md-12 b10@class.media",
+      "bookUrl": "a.0@href",
+      "coverUrl": "img@src",
+      "intro": "class.media-info@text",
+      "name": "class.media-title@a@text"
+    },
+    "ruleSearch": {
+      "author": "td.1@text",
+      "bookList": "tbody@tr",
+      "bookUrl": "td.0@a@href",
+      "name": "td.0@a@text"
+    },
+    "ruleToc": {
+      "chapterList": "class.col-md-6 item@a",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "/plus/search.php?q={{key}},\n{\"body\": \"id\"=\"search-form\"}",
+    "weight": -2,
+    "comment": "// 健康度:僵尸 最后更新2021-08-12"
+  },
+  {
+    "bookSourceComment": "[综合] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《诡秘之主》) 详情✓ OK 共1章 首章[第一章 绯红] 末章[第一章 绯红] OK 《第一章 绯红》 2141个汉字 OK 最新章《第一章 绯红》 2141个汉字",
+    "bookSourceGroup": "综合",
+    "bookSourceName": "神话小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.shenhuazhihou.com",
+    "bookUrlPattern": "https://www.shenhuazhihou.com/book/\\d+/",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 1260,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreScreen": "",
+    "exploreUrl": "小说::https://www.shenhuazhihou.com/book/<,index_{{page}}.html>",
+    "header": "",
+    "lastUpdateTime": 1769602489811,
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "",
+    "respondTime": 6923,
+    "ruleBookInfo": {
+      "author": ".m-infos@span.0@text",
+      "canReName": "",
+      "coverUrl": "img@src",
+      "init": "",
+      "intro": "p.0@text\n##(^|[。！？……]+[”」）……】]?)##$1<br>",
+      "kind": ".m-infos@span.1:2@text##.*：|.*：",
+      "lastChapter": ".m-upd@a@text",
+      "name": "h1@text",
+      "tocUrl": "",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "id.chaptercontent@p@html",
+      "imageStyle": "",
+      "nextContentUrl": "text.下一@href",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": "td.1@text",
+      "bookList": "tbody@tr",
+      "bookUrl": "a.0@href",
+      "coverUrl": "",
+      "intro": "",
+      "kind": "td.2@text",
+      "lastChapter": "",
+      "name": "td.0@a@text",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": ".author@text",
+      "bookList": ".book-coverlist",
+      "bookUrl": "a.0@href",
+      "coverUrl": "img@src",
+      "intro": ".intro@text",
+      "kind": "",
+      "lastChapter": "",
+      "name": "h4@a@text",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "#play_0@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "isVip": "",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "updateTime": ""
+    },
+    "searchUrl": "https://www.shenhuazhihou.com/e/search/index.php,{\n  \"body\": \"tbname=bookname&show=title,writer&tempid=1&keyboard={{key}}\",\n  \"method\": \"POST\"\n}",
+    "variableComment": "",
+    "weight": 1
+  },
+  {
+    "bookSourceComment": "[NSFW] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《[诡秘之主] 并依靠废物存活至今》) 详情✓ OK 共1章 首章[第1章] 末章[第1章] OK 《第1章》 1601个汉字 OK 最新章《第1章》 1601个汉字",
+    "bookSourceGroup": "NSFW",
+    "bookSourceName": "新御宅屋",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.xyuzhaiwu3.com/",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "coverDecodeJs": "",
+    "customOrder": 1679,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreScreen": "",
+    "exploreUrl": "   全 部   ::/wapsort/0_{{page}}.html\n玄幻奇幻::/wapsort/1_{{page}}.html\n武侠仙侠::/wapsort/2_{{page}}.html\n都市言情::/wapsort/3_{{page}}.html\n科幻网游::/wapsort/4_{{page}}.html\n惊悚悬疑::/wapsort/5_{{page}}.html\n耽美同人::/wapsort/6_{{page}}.html\n穿越架空::/wapsort/7_{{page}}.html\n高辣浓情::/wapsort/8_{{page}}.html\n禁忌百合::/wapsort/9_{{page}}.html\n精品文学::/wapsort/10_{{page}}.html",
+    "header": "",
+    "lastUpdateTime": 1721299489137,
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "",
+    "respondTime": 5373,
+    "ruleBookInfo": {
+      "author": ".article_info_td.0@div.0@text",
+      "canReName": "",
+      "coverUrl": "",
+      "init": "",
+      "intro": "[style=\"padding:5px;font-size:12px;color:#666; line-height:auto\"]@text",
+      "kind": ".article_info_td.0@div.3:1@text&&.article_info_td.1@div.0@text##.*：",
+      "lastChapter": ".article_info_td.0@div.2@a@text&&class.article_info_td@tag.time@text\n<js>result.replace(/(.*)\\s/,'$1 • ')</js>",
+      "name": "[style=\"background:none;\"]@text",
+      "tocUrl": "[style=\"color:red;\"]@href",
+      "wordCount": ""
+    },
+    "ruleContent": {
+      "content": "#nr1@html",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": "",
+      "sourceRegex": "",
+      "webJs": ""
+    },
+    "ruleExplore": {
+      "author": ".author@text||strong@text||span@text",
+      "bookList": ".s_m@.last_li||id.list_ul@li||.common-bookele",
+      "bookUrl": ".name@href||a.1@href||a.0@href",
+      "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'",
+      "intro": ".abstract@text",
+      "kind": ".words@text||time@text||a.0@text##.*：",
+      "lastChapter": "",
+      "name": ".name@text||h3@text||a.1@text",
+      "wordCount": ""
+    },
+    "ruleSearch": {
+      "author": "strong@text",
+      "bookList": ".common-bookele",
+      "bookUrl": "a.0@href",
+      "coverUrl": "@js:'https://img.gb84.com/image/1/1024/1024s.jpg'",
+      "intro": "",
+      "kind": ".lastupdate@text",
+      "lastChapter": "",
+      "name": ".articlename@text",
+      "wordCount": ""
+    },
+    "ruleToc": {
+      "chapterList": "ul@li!-1@a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "isVip": "",
+      "isVolume": "",
+      "nextTocUrl": "",
+      "updateTime": ""
+    },
+    "searchUrl": "/s.php,{\n'charset': '',\n'method': 'POST',\n'body': 'type=articlename&s={{key}}'\n}",
+    "variableComment": "",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "[NSFW] 五步验证 2025: 搜索✓(关键词[诡秘之主] 命中5条 样例=《[诡秘之主] 并依靠废物存活至今》) 详情✓ OK 共20章 首章[第1章 - 09-04] 末章[第20章 - 09-04] OK 《第11章 - 09-04》 1584个汉字 OK 最新章《第20章 - 09-04》 1760个汉字",
+    "bookSourceGroup": "NSFW",
+    "bookSourceName": "寂寞书库",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.jimoshuku.com",
+    "bookUrlPattern": "",
+    "concurrentRate": "",
+    "customButton": false,
+    "customOrder": 1831,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\":\"🎖🎖排  行🎖🎖\",\"url\":\" \",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"男点击\",\"url\":\"/top/rank.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"收藏榜\",\"url\":\"/top/collect.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"推荐榜\",\"url\":\"/top/vote.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"女点击\",\"url\":\"/top/nrank.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},\n{\"title\":\"🍀🍀书  库🍀🍀\",\"url\":\" \",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"更新时间\",\"url\":\"/shuku/0/0/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"入库时间\",\"url\":\"/shuku/0/0/0/0/0/0/postdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"编辑推荐\",\"url\":\"/shuku/0/0/0/0/0/0/toptime/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"总点击\",\"url\":\"/shuku/0/0/0/0/0/0/allvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"周点击\",\"url\":\"/shuku/0/0/0/0/0/0/weekvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"月点击\",\"url\":\"/shuku/0/0/0/0/0/0/monthvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"总推荐\",\"url\":\"/shuku/0/0/0/0/0/0/allvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"周推荐\",\"url\":\"/shuku/0/0/0/0/0/0/weekvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"月推荐\",\"url\":\"/shuku/0/0/0/0/0/0/monthvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"总鲜花\",\"url\":\"/shuku/0/0/0/0/0/0/allflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"周鲜花\",\"url\":\"/shuku/0/0/0/0/0/0/weekflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"月鲜花\",\"url\":\"/shuku/0/0/0/0/0/0/monthflower/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"总月票\",\"url\":\"/shuku/0/0/0/0/0/0/allvipvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"收藏数\",\"url\":\"/shuku/0/0/0/0/0/0/goodnum/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"玄幻奇幻\",\"url\":\"/shuku/0/1/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"武侠仙侠\",\"url\":\"/shuku/0/2/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"都市生活\",\"url\":\"/shuku/0/3/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"历史军事\",\"url\":\"/shuku/0/4/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"游戏竞技\",\"url\":\"/shuku/0/5/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"科幻未来\",\"url\":\"/shuku/0/6/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"恐怖悬疑\",\"url\":\"/shuku/0/7/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"二次元\",\"url\":\"/shuku/0/8/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"古代言情\",\"url\":\"/shuku/0/9/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"现代言情\",\"url\":\"/shuku/0/10/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"幻想奇缘\",\"url\":\"/shuku/0/11/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"浪漫青春\",\"url\":\"/shuku/0/12/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"网络情缘\",\"url\":\"/shuku/0/13/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"科幻空间\",\"url\":\"/shuku/0/14/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"规格灵异\",\"url\":\"/shuku/0/15/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"N次元\",\"url\":\"/shuku/0/16/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"言情美文\",\"url\":\"/shuku/0/17/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"其他类型\",\"url\":\"/shuku/0/18/0/0/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"新书上传\",\"url\":\"/shuku/0/0/0/0/0/1/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"情节展开\",\"url\":\"/shuku/0/0/0/0/0/2/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"精彩纷呈\",\"url\":\"/shuku/0/0/0/0/0/3/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"接近尾声\",\"url\":\"/shuku/0/0/0/0/0/4/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"已经完本\",\"url\":\"/shuku/0/0/0/0/0/5/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"字数\",\"url\":\"/shuku/0/0/0/0/0/0/words/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"30万以下\",\"url\":\"/shuku/0/0/0/1/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"30-50万\",\"url\":\"/shuku/0/0/0/2/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"50-100万\",\"url\":\"/shuku/0/0/0/3/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"100-200万\",\"url\":\"/shuku/0/0/0/4/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"200万以上\",\"url\":\"/shuku/0/0/0/5/0/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"三日内\",\"url\":\"/shuku/0/0/0/0/1/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"七日内\",\"url\":\"/shuku/0/0/0/0/2/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"半月内\",\"url\":\"/shuku/0/0/0/0/3/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"一月内\",\"url\":\"/shuku/0/0/0/0/4/0/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+    "header": "",
+    "lastUpdateTime": 1722688585064,
+    "loginCheckJs": "",
+    "loginUi": "",
+    "loginUrl": "",
+    "respondTime": 5679,
+    "ruleBookInfo": {
+      "author": "class.xq_bookne@tag.div.2@text",
+      "coverUrl": "class.bookimg@img@src",
+      "init": "",
+      "intro": "class.bookintro@text",
+      "kind": "class.xq_bookne@tag.div.3@text&&class.xq_bookne@tag.div.4@text##类别：|状态：",
+      "lastChapter": "id.newlist@tag.ul@tag.li.0@tag.a@text",
+      "name": "class.one@text",
+      "tocUrl": "class.btn_book@tag.a.3@href",
+      "wordCount": "class.xq_bookne@tag.div.5@text##字数："
+    },
+    "ruleContent": {
+      "content": "id.YiJianZhan@html##本章未完.*继续阅读|上一章|目录|下一页|上一页|下一章",
+      "nextContentUrl": "text.下一页@href",
+      "replaceRegex": "##(‘’)##\\\""
+    },
+    "ruleExplore": {
+      "author": "class.book_other@textNodes",
+      "bookList": "id.sitebox@dl",
+      "bookUrl": "tag.a@href",
+      "coverUrl": "img@src",
+      "intro": "class.book_des@text",
+      "kind": "class.book_other@span@text##\\|",
+      "name": "h3@tag.a.0@text",
+      "wordCount": "class.tag-small blue@text"
+    },
+    "ruleSearch": {
+      "author": "class.book_other@textNodes",
+      "bookList": "id.sitebox@dl",
+      "bookUrl": "tag.a@href",
+      "checkKeyWord": "gl",
+      "coverUrl": "img@src",
+      "intro": "class.book_des@text",
+      "kind": "class.book_other@span@text##\\|",
+      "name": "h3@tag.a.0@text",
+      "wordCount": "class.tag-small blue@text"
+    },
+    "ruleToc": {
+      "chapterList": "id.readerlist@tag.ul@tag.li",
+      "chapterName": "a@text##\\>",
+      "chapterUrl": "a@href",
+      "nextTocUrl": "text.下一页@href||option@value"
+    },
+    "searchUrl": "/modules/article/search.php,{\n'charset':'utf-8',\n'method':'POST',\n'body':'searchkey={{key}}'\n}",
+    "weight": 0
+  },
+  {
+    "bookSourceUrl": "https://www.banshanren.org",
+    "bookSourceName": "搬山人小说",
+    "bookSourceGroup": "NSFW",
+    "bookSourceType": 0,
+    "bookUrlPattern": "https://www\\.banshanren\\.org/banshan/\\d+\\.html",
+    "customOrder": 1674,
+    "enabled": true,
+    "enabledExplore": true,
+    "respondTime": 180000,
+    "bookSourceComment": "[NSFW] 五步验证 2025: 搜索✓(命中5条) 详情✓ 目录✓(28章,内嵌JSON,JS规则已人工解析) 正文✓(中间章3411字/末章1475字) 最新章节✓(第28章 收下便宜师傅，吴谦破金丹)",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9\"}",
+    "searchUrl": "https://www.banshanren.org/search/?searchkey={{key}}&page={{page}}",
+    "exploreUrl": "[{\"name\":\"全部最新\",\"url\":\"https://www.banshanren.org/list/?genre=0&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"新上架\",\"url\":\"https://www.banshanren.org/list/?genre=0&status=all&length=all&order=new&page={{page}}\"},{\"name\":\"人气优先\",\"url\":\"https://www.banshanren.org/list/?genre=0&status=all&length=all&order=visit&page={{page}}\"},{\"name\":\"字数最多\",\"url\":\"https://www.banshanren.org/list/?genre=0&status=all&length=all&order=words&page={{page}}\"},{\"name\":\"新书榜\",\"url\":\"https://www.banshanren.org/rank/?board=new\"},{\"name\":\"收藏榜\",\"url\":\"https://www.banshanren.org/rank/?board=goodnum\"},{\"name\":\"周热读榜\",\"url\":\"https://www.banshanren.org/rank/?board=weekvisit\"},{\"name\":\"月热读榜\",\"url\":\"https://www.banshanren.org/rank/?board=monthvisit\"},{\"name\":\"总热读榜\",\"url\":\"https://www.banshanren.org/rank/?board=allvisit\"},{\"name\":\"都市\",\"url\":\"https://www.banshanren.org/list/?genre=7&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"同人\",\"url\":\"https://www.banshanren.org/list/?genre=9&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"玄幻\",\"url\":\"https://www.banshanren.org/list/?genre=10&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"校园\",\"url\":\"https://www.banshanren.org/list/?genre=11&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"熟女\",\"url\":\"https://www.banshanren.org/list/?genre=19&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"NTR\",\"url\":\"https://www.banshanren.org/list/?genre=22&status=all&length=all&order=update&page={{page}}\"},{\"name\":\"百合\",\"url\":\"https://www.banshanren.org/list/?genre=26&status=all&length=all&order=update&page={{page}}\"}]",
+    "ruleExplore": {
+      "bookList": "@css:article.bl-book, li.bl-book",
+      "name": "@css:h2 a@text",
+      "author": "@css:p.bl-meta a@text",
+      "intro": "@css:p.bl-intro@text",
+      "kind": "@css:.bl-tags a@text",
+      "coverUrl": "@css:img.cover-art@data-cover-original",
+      "bookUrl": "@css:h2 a@href"
+    },
+    "ruleSearch": {
+      "bookList": "@css:article.ed-book",
+      "name": "@css:h3 a@text",
+      "author": "@css:div.ed-book-copy > div > span@text##^([^\\s]+)[\\s\\S]*$##$1",
+      "intro": "@css:p@text",
+      "kind": "@css:a.ed-book-genre@text",
+      "coverUrl": "@css:img.cover-art@data-cover-original",
+      "bookUrl": "@css:a.ed-cover@href"
+    },
+    "ruleBookInfo": {
+      "name": "@css:h1#book-title@text",
+      "author": "@css:.detail-author a@text",
+      "kind": "@css:.breadcrumbs a[href^=\"/list/\"]@text",
+      "intro": "@css:meta[property=og:description]@content",
+      "coverUrl": "@css:meta[property=og:image]@content",
+      "lastChapter": "<js>\nvar h = String(result || '');\nvar m = h.match(/<script[^>]*id=\"chapter-data\"[^>]*>([\\s\\S]*?)<\\/script>/);\nvar out = '';\nif (m) {\n  try {\n    var arr = JSON.parse(m[1]);\n    for (var i = arr.length - 1; i >= 0; i--) {\n      var c = arr[i];\n      if (c && c.available !== false && c.cname) { out = String(c.cname); break; }\n    }\n  } catch (e) { out = ''; }\n}\nout\n</js>",
+      "updateTime": ""
+    },
+    "ruleToc": {
+      "chapterList": "<js>\nvar h = String(result || '');\nvar m = h.match(/<script[^>]*id=\"chapter-data\"[^>]*>([\\s\\S]*?)<\\/script>/);\nvar out = [];\nif (m) {\n  var arr = null;\n  try { arr = JSON.parse(m[1]); } catch (e) { arr = null; }\n  if (arr && arr.length) {\n    var seen = {};\n    for (var i = arr.length - 1; i >= 0; i--) {\n      var c = arr[i];\n      if (!c || c.available === false) continue;\n      var nm = String(c.cname || '').replace(/^\\s+|\\s+$/g, '');\n      var u = String(c.cid_url || '');\n      if (nm === '' || u === '') continue;\n      if (seen[nm]) continue;\n      seen[nm] = 1;\n      out.unshift(JSON.stringify({ n: nm, u: 'https://www.banshanren.org' + u }));\n    }\n  }\n}\nout\n</js>",
+      "chapterName": "$.n",
+      "chapterUrl": "$.u"
+    },
+    "ruleContent": {
+      "content": "@css:div#rtext > p@text",
+      "nextContentUrl": "<js>\nvar h = String(result || '');\nvar cur = String(baseUrl || '');\nvar m = h.match(/本章第\\s*(\\d+)\\s*\\/\\s*(\\d+)\\s*页/);\nvar out = '';\nif (m) {\n  var idx = parseInt(m[1], 10);\n  var tot = parseInt(m[2], 10);\n  if (idx >= 1 && idx < tot) {\n    var base = cur.replace(/_\\d+(\\.html?)$/i, '$1');\n    if (/\\.html?$/i.test(base)) out = base.replace(/\\.html?$/i, '_' + (idx + 1) + '.html');\n  }\n}\nout\n</js>"
+    },
+    "lastUpdateTime": "1796776296287",
+    "comment": "// 健康度:活跃 最后更新2026-12-09"
+  }
+]
